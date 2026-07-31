@@ -266,50 +266,67 @@ plt.axis("on")
 
 1. Original Image.
 
+<img width="1209" height="351" alt="image" src="https://github.com/user-attachments/assets/598c32a9-1922-4cb3-bb46-b170357fa983" />
 
 
 
 2. Image with Line.
 
+<img width="1240" height="361" alt="image" src="https://github.com/user-attachments/assets/9ae97881-0112-4eca-84fa-70d5babd0f58" />
 
 3. Image with Circle.
+<img width="1235" height="368" alt="image" src="https://github.com/user-attachments/assets/e8d8cf21-d1c2-49e7-8e96-429d64c61862" />
 
 
 4. Image with Rectangle.
+<img width="1240" height="360" alt="image" src="https://github.com/user-attachments/assets/7aceb009-a565-4f5a-b89b-328193491e11" />
 
 
 5. Image with Text.
 
+<img width="1218" height="359" alt="image" src="https://github.com/user-attachments/assets/d96d3796-7657-4aca-846e-d73d91b58782" />
 
 6. Original RBG Image.
 
+<img width="1213" height="368" alt="image" src="https://github.com/user-attachments/assets/c896f495-4a37-4dfd-a7b7-8e6783353278" />
 
 7. HSV Image .
+<img width="1226" height="360" alt="image" src="https://github.com/user-attachments/assets/6057d063-ad10-4581-b429-de0e0d9d5f25" />
 
 
 
 8. GrayScale Image.
 
+<img width="1232" height="367" alt="image" src="https://github.com/user-attachments/assets/e9c20613-1793-464b-9f04-d886360dfb7d" />
 
 9. YCrCb Image.
 
+<img width="1231" height="363" alt="image" src="https://github.com/user-attachments/assets/6ce12cdc-53f9-440c-a64f-344f80801214" />
 
 10. HSV to Original RGB Image.
 
+<img width="1226" height="370" alt="image" src="https://github.com/user-attachments/assets/9fa93b79-e4cd-4b63-a3c4-bb30e60f3cd2" />
 
 11. Image with White Block
 
+<img width="1240" height="380" alt="image" src="https://github.com/user-attachments/assets/b2027e85-d2ab-4379-a2d3-906965bad12a" />
 
 12. Resized Image(Half Image).
+<img width="1228" height="456" alt="image" src="https://github.com/user-attachments/assets/cf19bb24-0256-48af-9c8b-31bf3af86ca9" />
 
 
 13. Cropped Region Image .
+<img width="1244" height="464" alt="image" src="https://github.com/user-attachments/assets/1393eba3-3023-4db2-b4a0-947fec5d279d" />
 
 
 14. Flipped Vertical Image.
 
+<img width="1234" height="372" alt="image" src="https://github.com/user-attachments/assets/74afcde8-4dcc-4228-a11b-deec430906e3" />
+
 
 15. Flipped Horizontal Image.
+
+<img width="1239" height="373" alt="image" src="https://github.com/user-attachments/assets/02bc88c6-0081-432c-88ca-330fa67bc19a" />
 
 
 ## RESULT :
